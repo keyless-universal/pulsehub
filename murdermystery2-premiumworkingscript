@@ -1,2 +1,1 @@
-here is your script 
-Link: loadstring(game:HttpGet("https://cdn.sourceb.in/bins/O3NwG07zU7/0", true))()
+loadstring(game:HttpGet("https://cdn.sourceb.in/bins/O3NwG07zU7/0", true))()
