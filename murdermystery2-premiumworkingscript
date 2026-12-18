@@ -1,1 +1,1 @@
- loadstring(game:HttpGet("https://raw.githubusercontent.com/LATEST-VERSIONS/SUMMER-UPDATE2026/refs/heads/main/AIMBOTSCRIPT-PREMIUMORIGINAL"))()
+loadstring(game:HttpGet("https://cdn.project-reverse.org/MM2-Christmas2026-PulseHub.luau"))()
